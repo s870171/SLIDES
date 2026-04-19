@@ -1,0 +1,5 @@
+Welcome to the narrated deck generator test. This is the first slide, introducing the tool.
+<break time="2s"/>
+Here is slide two. It contains a mid-sentence pause <break time="2s"/> to verify inline breaks are preserved. Then we continue talking.
+<break time="2s"/>
+And this is the closing slide. Thanks for watching the test run.
